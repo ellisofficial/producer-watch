@@ -1,42 +1,10 @@
 [
   {
-    "producer": "Dr. Luke",
-    "release_date": null,
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "Don’t Need Him",
-    "url": "https://musicbrainz.org/recording/59ad385a-b4cf-42a0-92dc-ac405dfcf2fa"
-  },
-  {
-    "producer": "Dr. Luke",
-    "release_date": "2026-03-03",
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "London’s Burning",
-    "url": "https://musicbrainz.org/recording/e0f8e0ff-0f25-4349-a764-fa61385e8b8d"
-  },
-  {
-    "producer": "Dr. Luke",
-    "release_date": null,
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "No Touchy",
-    "url": "https://musicbrainz.org/recording/1a573153-84fc-481c-a40c-9b8c6d5094d6"
-  },
-  {
-    "producer": "Dr. Luke",
+    "producer": "Vaughn Oliver",
     "release_date": null,
     "role": "producer",
     "source": "musicbrainz",
     "title": "Pickup",
     "url": "https://musicbrainz.org/recording/b3d9f37c-3cae-4426-8d1e-c7678b6147b6"
-  },
-  {
-    "producer": "Thom Bridges",
-    "release_date": "2026-12-11",
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "Summer Is a State of Mind",
-    "url": "https://musicbrainz.org/recording/f74b7b5c-0f9e-4cea-b043-7550d25bf591"
   }
 ]
