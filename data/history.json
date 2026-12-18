@@ -2,69 +2,6 @@
   {
     "logged_on": "2026-09-17",
     "producer": "Max Martin",
-    "release_date": null,
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "yes, and? (slowed)",
-    "url": "https://musicbrainz.org/recording/0d7783ec-dcfa-4353-82ad-2561618e86b9"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Max Martin",
-    "release_date": "2024-01-17",
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "yes, and? (sped up)",
-    "url": "https://musicbrainz.org/recording/02a8fcd1-705a-438c-82cd-15ace094fe52"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Max Martin",
-    "release_date": "2024-01-17",
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "yes, and? (sped up)",
-    "url": "https://musicbrainz.org/recording/2289b35e-3fa2-4cad-97aa-9f16421a5d8a"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Max Martin",
-    "release_date": "2012-09-17",
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "Your Body",
-    "url": "https://musicbrainz.org/recording/826ddcb2-95eb-4bb0-aaae-e49db29b1590"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Max Martin",
-    "release_date": null,
-    "role": "programming",
-    "source": "musicbrainz",
-    "title": "dandelion",
-    "url": "https://musicbrainz.org/recording/df36c581-8411-476a-99da-22382143d0a1"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Max Martin",
-    "release_date": null,
-    "role": "programming",
-    "source": "musicbrainz",
-    "title": "One Last Time",
-    "url": "https://musicbrainz.org/recording/9f24c0f7-a644-4074-8fbd-a1dba03de129"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Max Martin",
-    "release_date": null,
-    "role": "programming",
-    "source": "musicbrainz",
-    "title": "Rock n Roll",
-    "url": "https://musicbrainz.org/recording/49d6c691-5c85-4443-af24-86aea22d99c9"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Max Martin",
     "release_date": "2014-09-02",
     "role": "programming",
     "source": "musicbrainz",
@@ -12960,5 +12897,61 @@
     "source": "press",
     "title": "Forge Christian vs Stargate - Girls Varsity Soccer 04/20/2027 | Watch Live & On Demand - NFHS Network",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPanBiZUpkWDF6N29yakN4T3YwUVpmVzZhVUxrNDIxSzB0N0pKdFRsbE1RZTJTMXFCc2RJdGk0blVXb0pfRE1YZEhNel80MjRNNjlTWEdwZEN3LTZ5blhQQ2k3d2hpQlVpNXRqLWF6dGVvZGNaZTE1czF6THdZVk1RS1dqb1hnVzhuNjF6b0lfQQ?oc=5"
+  },
+  {
+    "logged_on": "2026-12-18",
+    "producer": "Max Martin",
+    "release_date": "Fri, 18 Dec 2026 12:00:00 GMT",
+    "source": "press",
+    "title": "Britney Spears – Criminal - TrendyHipHop",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mX21DWmFFYUExd0czSVFRNERGaVNUTXdrd0phNXk4NXFhZk5LM1ZuNW5BcE9LR0hsSWNGb1IxWU9uSUM3dFRxcDNabXBWTy1ycmR0SlA3RmtpdlFNNTRZU3g5TF9FTEp1NUp4dw?oc=5"
+  },
+  {
+    "logged_on": "2026-12-18",
+    "producer": "Stargate",
+    "release_date": "Thu, 17 Dec 2026 15:30:18 GMT",
+    "source": "press",
+    "title": "Two Titans Of '90s Sci-Fi TV Are Being Rebooted At The Same Time - ScreenRant",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LeEk2SE4yXzZ5allLY3N2eWpob0ZXOUlLYlF6d1pLZHprdXp1bGR5dXI0SjFpWmpOSFhVSzltUFM4WE1QUER1RndhOTkxMlhWQkpNb3lWVlVXUUZ4cUVhRFFSMnJiSnR5c0FXTHk0STJ5WTBZ?oc=5"
+  },
+  {
+    "logged_on": "2026-12-18",
+    "producer": "Stargate",
+    "release_date": "Wed, 16 Dec 2026 22:19:03 GMT",
+    "source": "press",
+    "title": "New RoboCop TV series executive produced by James Wan might start filming in January - JoBlo",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RTTRmVUl3U3ZVWnRZcWRTMkpEMzVMTGR2amFHY0JVX3lITGk4VU8tNmJxb3d5Zzd6aFJHZW9jOWdaMnA5Uk9RSGloOGlweW5VZVpKcG5yWnBmSnZh0gFiQVVfeXFMTzdhUk9fTGJqRjVmWnAwMFgzalhhZEU1TkUzVnVPMl92cDJTQ0xKOGNmbFJ0QWNzVGxSdVl3LUdMLThreWlMblJRanJKcWhyenEtcUc5UkszVGwzblFPanVrWmc?oc=5"
+  },
+  {
+    "logged_on": "2026-12-18",
+    "producer": "Stargate",
+    "release_date": "Thu, 17 Dec 2026 07:59:57 GMT",
+    "source": "press",
+    "title": "Forge Christian vs Stargate - Girls Junior Varsity Soccer 04/20/2027 | Watch Live & On Demand - NFHS Network",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOamttNk1xN0MyU3ZlSmZWMmxaN0VLN1gwMGlMQ2dNWWZHcW9lblNBQmhRTkxpbHk2S0Z2WFRpaDl0YTJvX0FiTlBYMmpRcF81SXJQRHVDZWwzS2xuQkxJenU3Y0YtSGQzVTVlOWpuMGI1MVdHWlY4UnU0c2dsM0piRWs4Slp0ay1jU0JJMnF1RQ?oc=5"
+  },
+  {
+    "logged_on": "2026-12-18",
+    "producer": "Margo XS",
+    "release_date": "Thu, 17 Dec 2026 15:00:15 GMT",
+    "source": "press",
+    "title": "RAYE, Brandi Carlile, MUNA & More to Be Honored at 2027 Resonator Awards - Billboard",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOWN0OE5MLVhqbVJiMkhmWm1OTFdneWJaMWZPcmlzRWQ5WXc0dDVYMlpjZEZGc0hjczJXMGRVeE5lUjdmTGh4c19UanUtZU1ZNEY1SXBTWk9tVUF0cThXZTdXQ3FVZTE5S19kX1NGNnAxdVdKUzhaN25GTUFPYUlKTC1nbFlid3FIVlJpWFFHSlVRd2R4aHp2MDdGYjE4dmwyaGMxVg?oc=5"
+  },
+  {
+    "logged_on": "2026-12-18",
+    "producer": "Margo XS",
+    "release_date": "Thu, 17 Dec 2026 17:11:00 GMT",
+    "source": "press",
+    "title": "Resonator Awards to Honor Raye, Brandi Carlile, More - Variety",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZktjTURVYU5IU19sZ0lYbXNIMlpDeFZXSElLS2ZIM3dUQlo3MFFINFhGM3pWYkdveDFFV2Y5ck5aYVRMYTBtRXh6bzNfMFBwaTRPNU1Pdm5fell6VUJ4VmJPY3B2R2V0Mm50NlhUT09tWEFENC1TaTAzMDQ0SmlEMmNHVUJCbUEzWElqRGhDRERqRGs?oc=5"
+  },
+  {
+    "logged_on": "2026-12-18",
+    "producer": "Margo XS",
+    "release_date": "Thu, 17 Dec 2026 18:05:06 GMT",
+    "source": "press",
+    "title": "RAYE, Brandi Carlile, MUNA To Be Honored With Resonator Awards - Hits Daily Double",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaWVUMm5Wc014WGxlMmhCT2phUEROeDliRDhsckhOTmtpeDhrd1Vob0ZDdDJSVUl6Q1NjNzhQUHB0TkdEVFBSalRQcS0xSVNrcE9HN2VueTdRYTdlV3FJYm80clo3dG4wdS1sWTM2bEZONl9QcUlXdm1EZXBiVUdPeU9ZdmdYRjA?oc=5"
   }
 ]
