@@ -2,15 +2,6 @@
   {
     "logged_on": "2026-09-17",
     "producer": "Stargate",
-    "release_date": "1999-12-13",
-    "role": "engineer",
-    "source": "musicbrainz",
-    "title": "Two in a Million",
-    "url": "https://musicbrainz.org/recording/90ee962f-2a11-48dd-b6a5-95a3ae37488c"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Stargate",
     "release_date": null,
     "role": "engineer",
     "source": "musicbrainz",
@@ -12951,5 +12942,14 @@
     "source": "press",
     "title": "Sverre Nypan, Trondheim and Beyoncé’s ‘Irreplaceable’ - CONAN Daily",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVmRvdEZSQWdYY1lxOGtVTDFIT2N5V25qVG10YklrdlBQbzAxWHVOX1ZTeUFWcmRremdYVnphQm1YSU1zdDVVLTBXS19hSzZXQVp3QkFyWGQxT2MybllETUNHVzZBUmFYX3RKcFpYTjZmR1hybHdUalJOV0NSZnJjYXZFQXcwTW4yaFlwSA?oc=5"
+  },
+  {
+    "logged_on": "2026-12-22",
+    "producer": "Max Martin",
+    "release_date": "2027-01-10",
+    "role": "producer",
+    "source": "musicbrainz",
+    "title": "Fashion Reign",
+    "url": "https://musicbrainz.org/recording/2e6d9c60-6166-40c7-afe3-2afab631fae2"
   }
 ]

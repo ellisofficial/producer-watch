@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "producer": "Max Martin",
+    "release_date": "2027-01-10",
+    "role": "producer",
+    "source": "musicbrainz",
+    "title": "Fashion Reign",
+    "url": "https://musicbrainz.org/recording/2e6d9c60-6166-40c7-afe3-2afab631fae2"
+  }
+]
