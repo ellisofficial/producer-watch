@@ -3,51 +3,6 @@
     "logged_on": "2026-09-17",
     "producer": "Stargate",
     "release_date": null,
-    "role": "engineer",
-    "source": "musicbrainz",
-    "title": "WONDER",
-    "url": "https://musicbrainz.org/recording/dbc107a3-ef52-4d2b-92ed-a56815d544cf"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Stargate",
-    "release_date": "2003-03-31",
-    "role": "mix",
-    "source": "musicbrainz",
-    "title": "It's Okay",
-    "url": "https://musicbrainz.org/recording/5792d9ac-7044-4491-81e4-314adbc87b27"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Stargate",
-    "release_date": "2002",
-    "role": "mix",
-    "source": "musicbrainz",
-    "title": "Kiss Kiss (Stargate R&B mix)",
-    "url": "https://musicbrainz.org/recording/8b379187-2fc2-4fb9-880a-37f978d8159f"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Stargate",
-    "release_date": "1999-12-13",
-    "role": "mix-DJ",
-    "source": "musicbrainz",
-    "title": "Down at Club S",
-    "url": "https://musicbrainz.org/recording/423e5eed-3d23-4451-8469-74ff3bee045a"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Stargate",
-    "release_date": null,
-    "role": "mix-DJ",
-    "source": "musicbrainz",
-    "title": "Scandalous (Stargate radio mix)",
-    "url": "https://musicbrainz.org/recording/4af6b8fe-3ab2-4413-a3f9-0a9adeec7fc3"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Stargate",
-    "release_date": null,
     "role": "producer",
     "source": "musicbrainz",
     "title": "I Don’t Want a Lover (2001 mix)",
@@ -12951,5 +12906,46 @@
     "source": "musicbrainz",
     "title": "Fashion Reign",
     "url": "https://musicbrainz.org/recording/2e6d9c60-6166-40c7-afe3-2afab631fae2"
+  },
+  {
+    "logged_on": "2026-12-23",
+    "producer": "Tyler Spry",
+    "release_date": "2026-12-18",
+    "role": "producer",
+    "source": "musicbrainz",
+    "title": "Lean",
+    "url": "https://musicbrainz.org/recording/bbbf27e0-05fc-459d-a51a-db3b4c1bb4e0"
+  },
+  {
+    "logged_on": "2026-12-23",
+    "producer": "Max Martin",
+    "release_date": "Wed, 23 Dec 2026 08:54:12 GMT",
+    "source": "press",
+    "title": "The Biggest Surprises From Spotify Wrapped 2026: From Bad Bunny To Djo - PinkNews",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UT3RLSHVHd0ROQXBpTVVlTWl1SnNTSXowVzFLTGhCMVdkTlhYWWEzeGxvQmMzZ1h5d1pNNldUaEhQV2dGdGcxVS1jdzVkMjIycWM4ZkRRNnNHc3VTTlF2cExUM0NiYUFvc0VMZkxPaG0xSTdqUjNIYlFjcw?oc=5"
+  },
+  {
+    "logged_on": "2026-12-23",
+    "producer": "Max Martin",
+    "release_date": "Tue, 22 Dec 2026 00:00:00 GMT",
+    "source": "press",
+    "title": "Ariana Grande – Bad Thing (Bunny Hop) - Voxtrendy",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1dzdaeEwtbWtIbVgtOEl5VE0wbkdmaElVSVMyZXhiVnI4YjRWZmMwYnVKMGZ0d1NxNWtHYTFPUndHMkVSU2tBejV6RThLTzVzRTJxV05Hbi02bzJhaEdaZlJ6MjdOdXdyRlliY25pVQ?oc=5"
+  },
+  {
+    "logged_on": "2026-12-23",
+    "producer": "Max Martin",
+    "release_date": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "source": "press",
+    "title": "Taylor Swift – Pink Clouding - Voxtrendy",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBicV9NZEstRTg0VmdtbXgyd1l1NjlJS3ZmYVV0c203Nms3LWZEQzBQSDBmMUZBNVdQNWZrTzdZQ3dVR29sckF2aGRld1RTTWJoZ2tjUFZKYXlmSTZ4SloycEEyVFpUNlVzbUE?oc=5"
+  },
+  {
+    "logged_on": "2026-12-23",
+    "producer": "Margo XS",
+    "release_date": "Tue, 22 Dec 2026 19:25:41 GMT",
+    "source": "press",
+    "title": "Best Dance Pop Recording: Meet the 2027 Grammy Nominees - Grammy",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN0l2Wno4UWR1R1BPQUZsb2xvaEhEM1pjZVpmZTVveF9WOHNaeG5JUDJRYzAyRms0TkhCYXk3QlF5NFpjWGdqVXdLeFQ3a2FRQlUxTF9KOHBsaDNKZDJTQ3pNbFJYbjVIMEpQNFJkWjZXNDhIYVZNcEozbHB6UnNpTGdIeDY2alhET1NRdVhtYlM?oc=5"
   }
 ]
