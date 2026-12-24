@@ -2,24 +2,6 @@
   {
     "logged_on": "2026-09-17",
     "producer": "Stargate",
-    "release_date": null,
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "I Don’t Want a Lover (2001 mix)",
-    "url": "https://musicbrainz.org/recording/f3c11ab1-6870-4bd9-a81b-04065246226e"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Stargate",
-    "release_date": "2016-01-08",
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "Try Everything",
-    "url": "https://musicbrainz.org/recording/10dbdbe5-be32-43e6-bea8-b9a2f8b88915"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Stargate",
     "release_date": "2008-02-22",
     "role": "producer",
     "source": "musicbrainz",
@@ -12947,5 +12929,21 @@
     "source": "press",
     "title": "Best Dance Pop Recording: Meet the 2027 Grammy Nominees - Grammy",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN0l2Wno4UWR1R1BPQUZsb2xvaEhEM1pjZVpmZTVveF9WOHNaeG5JUDJRYzAyRms0TkhCYXk3QlF5NFpjWGdqVXdLeFQ3a2FRQlUxTF9KOHBsaDNKZDJTQ3pNbFJYbjVIMEpQNFJkWjZXNDhIYVZNcEozbHB6UnNpTGdIeDY2alhET1NRdVhtYlM?oc=5"
+  },
+  {
+    "logged_on": "2026-12-24",
+    "producer": "Grant Boutin",
+    "release_date": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "source": "press",
+    "title": "Tate McRae – Housewife - Voxtrendy",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZWTN1MmV4dldWMjB0dm1WY3Y5UVM0NE12aDFqVnpwZmw1TDczYXhfNEhFYUNBdFcyUHp4OXNOQ2ZYS2w4Sk1HSzRqMlZBYzRFZnJFMnl0MVZwTW4tT2c?oc=5"
+  },
+  {
+    "logged_on": "2026-12-24",
+    "producer": "Blake Slatkin",
+    "release_date": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "source": "press",
+    "title": "ADÉLA - Ain’t In LA | MP3 Download - Voxtrendy",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53U0FlVVoweFpxbUlKMXFpUXM2dEZuX1haTW1SQnFpdHBxNWdMeC1JVVhySVRkbDB4OENiU2RJVkRuWFl6czlRX2l1RFFZNmY4ZXRESTJUc3I?oc=5"
   }
 ]
