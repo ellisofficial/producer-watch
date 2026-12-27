@@ -2,42 +2,6 @@
   {
     "logged_on": "2026-09-17",
     "producer": "Stargate",
-    "release_date": "2015-11-06",
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "Adventure of a Lifetime",
-    "url": "https://musicbrainz.org/recording/77c6fb53-dc60-496b-a6a0-218b7c377487"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Stargate",
-    "release_date": null,
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "Ain’t Got You",
-    "url": "https://musicbrainz.org/recording/fae7ad0c-af9b-408c-964e-b60a4d65fa15"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Stargate",
-    "release_date": null,
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "Album Medley",
-    "url": "https://musicbrainz.org/recording/bb833698-1af1-4f99-91a2-aeb886ca8c1e"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Stargate",
-    "release_date": null,
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "All Hands on Deck",
-    "url": "https://musicbrainz.org/recording/a76ed67f-a9f2-4bc6-968e-057a2beb5620"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Stargate",
     "release_date": "2016-05-20",
     "role": "producer",
     "source": "musicbrainz",
@@ -12939,5 +12903,37 @@
     "source": "press",
     "title": "Tove Lo Celebrates The Friend Who Gets You Home Safely On “DNH” - That Eric Alper",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOVFRNzJGMVE4NlRRT3U3VkhwTWFKOWlNZll5UXUyb0FlNlZqOHhtQ1h3dlZtRTFNVVdBVERSX29aQThWVmpyd3F0UHBXODFyNUxEdEJicUFvU3Z2RE5LMGtPZ1NxVkNha21xVml5c0RMV3BybmNyV3luXzhzTzRhczk2b25HRHdtZUNyM0NqY2ZmRXYwdkRXdHZWTXR3QXJzT0hjaVhn?oc=5"
+  },
+  {
+    "logged_on": "2026-12-27",
+    "producer": "Max Martin",
+    "release_date": "Sat, 26 Dec 2026 09:05:20 GMT",
+    "source": "press",
+    "title": "Dudu Nobre, the samba songwriter who says Carnival pays in headaches - Martin Cid Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhS1ZVMmhNa0lrQUM4TC04UlBKYk5vREwyX3BrbDZoWDBlQlVubm1Ha0lXOGlxZUwtN1UxQnlJeVA0RjhPMlpETFl1Z3UydERhQlBCME1Ocw?oc=5"
+  },
+  {
+    "logged_on": "2026-12-27",
+    "producer": "Max Martin",
+    "release_date": "Sat, 26 Dec 2026 22:29:24 GMT",
+    "source": "press",
+    "title": "Carl Falk, the Swedish hitmaker behind One Direction who wants you to know he wrote it - Martin Cid Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2Z2hvdm1sWFRpZ3FMc19hY3llZEYtUWQ2U2VORVp6OEhBQkdVSDR0M2hyLUZOZDZMMUhNVDN1ZGRQOENWRnBzYTFkYmNybnJNSzBmVi1R?oc=5"
+  },
+  {
+    "logged_on": "2026-12-27",
+    "producer": "Stargate",
+    "release_date": "Sun, 27 Dec 2026 10:52:57 GMT",
+    "source": "press",
+    "title": "DefiLlama Adds Stargate DAO Hack With $43K Lost to a Phishing Link - Altcoin Buzz",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xY2RDV2VwdDFoSmpIazMtVDloOUFkSjBLMm5aMkFxNWdaelQ4MmFlU3BiQXhjdlllS1R2TnRRbVpwS2RrZzRDLWVDYXdjVVZGaWc3VWlfZEVsWmVucDJmSWdOOE1RaEQzclhmNmplZnJVdw?oc=5"
+  },
+  {
+    "logged_on": "2026-12-27",
+    "producer": "Tyler Spry",
+    "release_date": "Sat, 26 Dec 2026 00:00:00 GMT",
+    "source": "press",
+    "title": "LISA – Leave With Me - Voxtrendy",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WRElYbXY3OHZwaXRGSjJSWGd5WjJrTVJwZi1PRTNjREJRUXZRUHU4d0hkVV9LeENzTG9aUlV6SE9uUGtEa2oxYUZ6TldfeDN6X29GWG1LMWdmTk9tWUdaMg?oc=5"
   }
 ]
