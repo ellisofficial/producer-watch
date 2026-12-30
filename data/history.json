@@ -2,42 +2,6 @@
   {
     "logged_on": "2026-09-17",
     "producer": "Stargate",
-    "release_date": "2017-07-28",
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "Alone Again, Naturally",
-    "url": "https://musicbrainz.org/recording/56088b14-d8f6-479c-bb75-153e80d56dbe"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Stargate",
-    "release_date": "2015-12-04",
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "Amazing Day",
-    "url": "https://musicbrainz.org/recording/b9963369-5fa7-472a-9c42-9d59b28635fa"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Stargate",
-    "release_date": null,
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "America",
-    "url": "https://musicbrainz.org/recording/5e538033-d547-4c86-aa7c-a3df19da4676"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Stargate",
-    "release_date": null,
-    "role": "producer",
-    "source": "musicbrainz",
-    "title": "Angel",
-    "url": "https://musicbrainz.org/recording/8038c69d-29b8-4904-a308-bbff76f66eef"
-  },
-  {
-    "logged_on": "2026-09-17",
-    "producer": "Stargate",
     "release_date": "2009-03-14",
     "role": "producer",
     "source": "musicbrainz",
@@ -12929,5 +12893,37 @@
     "source": "press",
     "title": "Zhou Shen Releases Debut All-English Album SHEN Worldwide, Embarking on a New Musical Exploration with Six International Producers - www.aap.com.au",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKd3NqQmJwLW1SY2w2Ym1pTnBzOWRHNFFhbUp5dlVxWmlDRFFDYTJGOVFZNlk3RGlRbDBWVW93Q0FiMHRaM1R6cVhDbkdOd214TkRfcnFuY2ZoZ0oxNW1mcnlFVTBPZVB3?oc=5"
+  },
+  {
+    "logged_on": "2026-12-30",
+    "producer": "Max Martin",
+    "release_date": "Tue, 29 Dec 2026 05:28:22 GMT",
+    "source": "press",
+    "title": "Most Disappointing Albums of 2026 - The Needle Drop",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YaUxuQ25PaUNOY2E3dWpuMktJbW9qLWFuaW50UnJKUnhkSEVMOW1pMzJ3ekRVZi1YVE1jdVM3SXktcGRmcnpnMWFyWVJ3STkxMUVvZkZLUjNySnVCbWcwSUZTV2RsVXBla19wbm5XODZRZ2F5N1Y4?oc=5"
+  },
+  {
+    "logged_on": "2026-12-30",
+    "producer": "Cirkut",
+    "release_date": "Tue, 29 Dec 2026 11:27:14 GMT",
+    "source": "press",
+    "title": "[PRNewswire] Zhou Shen Releases Debut Album SHEN Worldwide - Yonhap News Agency",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoTWM3SDdtYTVZamk4TnVDeG10c0l4RFJjclpPS1dUY3FaSFVUbDR1NTRIWVhUcHhRaGdJMlQ3UE9rUkluSXRpWVRfWWpmbFg0UFRDNVZIc1ZfQ1o1LTgwalRRWE5CcmlSQ2xzblJjTWZsNTRaTHY1V2YxWjBNbnc?oc=5"
+  },
+  {
+    "logged_on": "2026-12-30",
+    "producer": "Blake Slatkin",
+    "release_date": "Wed, 30 Dec 2026 09:15:43 GMT",
+    "source": "press",
+    "title": "Tom And Jerry by John Mayer - Songfacts",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MLWM3a3NzNzgxRFBUTDdyLVJrN09oakRXSUtuNFZSY2JydlVQQ09odC1LVzBydi1JWjJzWnZLd1YtQnNSS1drMHJ1OTlMS1ZGRnpTM05ZLWN3X00weW5zTDNRQnQ5cFU?oc=5"
+  },
+  {
+    "logged_on": "2026-12-30",
+    "producer": "Blake Slatkin",
+    "release_date": "Wed, 30 Dec 2026 09:12:22 GMT",
+    "source": "press",
+    "title": "Pure by Sienna Spiro - Songfacts",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JWWpNSnpHOGRIT3V6dmRFTm1iYWZlRDJnREw3S3FPZ0hicGpBYXA1SWhXSmg5WFBKcjJVZzMtS2lBVGlqZUdydjZGeFlUamVndzA1VjRhZzBWd1hXN0E?oc=5"
   }
 ]
